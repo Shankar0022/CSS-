@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .parent{
+            background-color: aqua;
+        }
+        .parent>h1,center{
+            color: red;
+        }
+        h2{
+            color: blue;
+        }
+        h3{
+            color: pink;
+        }
+
+        .child{
+            color: brown;
+        }
+        .child>ol,p+li,li{
+            color: antiquewhite;
+        }
+        .extra>h2~h4{
+            color: green;
+        }
+        .extra>p,h3{
+            color: greenyellow;
+        }
+        
+    </style>
+    <div class="parent">
+        <center><h1> HOTEL MENU  </h1></center> 
+        <h2> APPETIZERS :-</h2>
+        <h3>  Special salads :-</h3>
+        <h3> 1) Green salad </h3>
+        <h3> 2) chocolate salad </h3>
+
+
+        <div class="child"> 
+            <h1> VEG SOUPS :- </h1>
+            <P> 1) Veg sweet corn soup </P>
+            <p> 2) lemon coriander soup </p>
+            <ul>
+                <li> 3) chiken corn soup </li>
+                <li> 4) dragon chiken soup </li>
+            </ul>
+        </div>
+
+        <div class="extra">
+            <h2> mango colada </h2>
+            <p> virgin mujito </p>
+            <h3> friut punch </h3>
+            <h4> blue lagoon </h4>
+
+        </div>
+
+    </div>
+</body>
+</html>
